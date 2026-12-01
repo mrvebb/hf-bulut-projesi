@@ -1,0 +1,12 @@
+# torch'un CPU sürümünü PyTorch'un kendi paket sunucusundan indir.
+# CPU sürümü GPU (CUDA) sürümünden çok daha küçüktür; düşük RAM/diskli sanal makine için uygundur.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+
+# Hugging Face modelini indirip çalıştırmak için (pipeline burada)
+transformers==5.24.1
+
+# Web arayüzü için
+gradio==6.32.0
+
+# Sürümler sabitlendi: lokal, Docker ve sanal makinede aynı sürümler kurulur.

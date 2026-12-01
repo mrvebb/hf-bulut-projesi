@@ -1,0 +1,12 @@
+# GitHub'a GÖNDERİLMEYECEK dosyalar
+
+# Sanal ortam: büyük ve bilgisayara özel; requirements.txt ile yeniden kurulur
+venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Editör ayarları
+.vscode/
+.idea/

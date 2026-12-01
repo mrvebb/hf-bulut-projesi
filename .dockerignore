@@ -1,0 +1,19 @@
+# Docker imajına GÖNDERİLMEYECEK dosyalar.
+# Gereksiz dosyalar build'i yavaşlatır ve imajı büyütür.
+
+# Sanal ortam: Windows'a özel ve çok büyük; konteyner paketleri kendisi kuruyor
+venv/
+
+# Python'un derlenmiş önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Editör ve sürüm kontrolü dosyaları
+.vscode/
+.idea/
+.git/
+
+# Docker'ın kendi dosyaları ve dokümantasyon (çalışma için gerekmez)
+Dockerfile
+.dockerignore
+README.md
